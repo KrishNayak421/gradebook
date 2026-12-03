@@ -53,10 +53,3 @@ To change the daily penalty for the demo:
 
 This writes only `submission/grades_comparison.csv` and prints the 15 students whose grades move. The baseline files remain untouched. The export cutoff stays **2026-11-20 12:00 UTC**, even when running later.
 
-## Assignment and handoff
-
-Original instructions: [assignment README](https://github.com/Scholera-Inc/data-engineering-take-home), [SYLLABUS.md](docs/SYLLABUS.md), [data/SCHEMA.md](data/SCHEMA.md). These and the [job description](https://www.scholera-inc.com/work-with-us/d8d58ae3-2217-4f0b-a1e8-289a54ade744) were read before implementation. The role's focus on SQL, validation, explainability and privacy guided this work.
-
-The local origin is `KrishNayak421/gradebook`; its public API lookup returned 404, so visibility and template provenance are unverified. Source data is unchanged; the original starter is now in `scripts/starter.py`. There were no initial commits; no commits or pushes were made during this work.
-
-Before submitting, confirm your copy was created with **Use this template**. If necessary, create that copy, clone it, and copy these solution files into it while preserving its original data. Review and commit the work with honest history, make the repository public, record [DEMO.md](docs/DEMO.md), and upload the video with access requiring no sign-in. Email the repo, report and video links to **patelharshil@scholera-inc.com**, subject **Data Engineering take-home: <your name>**. Publishing, video upload and email remain your steps.
